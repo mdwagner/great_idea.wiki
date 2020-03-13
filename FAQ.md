@@ -1,0 +1,1 @@
+* Name git branches corresponding to github issue number in this format: `gi-123`
